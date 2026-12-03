@@ -496,22 +496,22 @@
   "BFBIO": {
     "capital_start": 100000.0,
     "cash": 62.15,
-    "equity": 60228.15,
+    "equity": 59240.35,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-05",
       "buy_price": 132.62,
       "cost": 59546.38,
-      "last_price": 134.0,
-      "market_value": 60166.0,
+      "last_price": 131.8,
+      "market_value": 59178.2,
       "symbol": "BFBIO",
       "units": 449,
-      "unrealized_pct": 1.04,
-      "unrealized_pnl": 619.62
+      "unrealized_pct": -0.62,
+      "unrealized_pnl": -368.18
     },
     "realized_pnl": -40391.47,
     "symbol": "BFBIO",
-    "total_return_pct": -39.77,
+    "total_return_pct": -40.76,
     "trades": [
       {
         "action": "BUY",
@@ -687,10 +687,20 @@
   },
   "CPHL": {
     "capital_start": 100000.0,
-    "cash": 128542.65,
+    "cash": 36.37,
     "equity": 128542.65,
-    "in_position": false,
-    "position": null,
+    "in_position": true,
+    "position": {
+      "buy_date": "2026-12-03",
+      "buy_price": 62.87,
+      "cost": 128506.28,
+      "last_price": 62.87,
+      "market_value": 128506.28,
+      "symbol": "CPHL",
+      "units": 2044,
+      "unrealized_pct": 0.0,
+      "unrealized_pnl": 0.0
+    },
     "realized_pnl": 28542.65,
     "symbol": "CPHL",
     "total_return_pct": 28.54,
@@ -1018,9 +1028,16 @@
         "price": 62.64,
         "proceeds": 128537.28,
         "units": 2052
+      },
+      {
+        "action": "BUY",
+        "cost": 128506.28,
+        "date": "2026-12-03",
+        "price": 62.87,
+        "units": 2044
       }
     ],
-    "trades_count": 36
+    "trades_count": 37
   },
   "DCR": {
     "capital_start": 100000.0,
@@ -1200,22 +1217,22 @@
   "DGKC": {
     "capital_start": 100000.0,
     "cash": 112.99,
-    "equity": 198627.79,
+    "equity": 200558.29,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-06",
       "buy_price": 200.41,
       "cost": 198405.9,
-      "last_price": 200.52,
-      "market_value": 198514.8,
+      "last_price": 202.47,
+      "market_value": 200445.3,
       "symbol": "DGKC",
       "units": 990,
-      "unrealized_pct": 0.05,
-      "unrealized_pnl": 108.9
+      "unrealized_pct": 1.03,
+      "unrealized_pnl": 2039.4
     },
     "realized_pnl": 98518.89,
     "symbol": "DGKC",
-    "total_return_pct": 98.63,
+    "total_return_pct": 100.56,
     "trades": [
       {
         "action": "BUY",
@@ -1446,22 +1463,22 @@
   "EFERT": {
     "capital_start": 100000.0,
     "cash": 146.04,
-    "equity": 160753.34,
+    "equity": 158942.94,
     "in_position": true,
     "position": {
       "buy_date": "2026-09-07",
       "buy_price": 189.52,
       "cost": 138349.6,
-      "last_price": 220.01,
-      "market_value": 160607.3,
+      "last_price": 217.53,
+      "market_value": 158796.9,
       "symbol": "EFERT",
       "units": 730,
-      "unrealized_pct": 16.09,
-      "unrealized_pnl": 22257.7
+      "unrealized_pct": 14.78,
+      "unrealized_pnl": 20447.3
     },
     "realized_pnl": 38495.64,
     "symbol": "EFERT",
-    "total_return_pct": 60.75,
+    "total_return_pct": 58.94,
     "trades": [
       {
         "action": "BUY",
@@ -1674,22 +1691,22 @@
   "ENGROH": {
     "capital_start": 100000.0,
     "cash": 194.65,
-    "equity": 238847.96,
+    "equity": 235779.8,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-06",
       "buy_price": 272.41,
       "cost": 217655.59,
-      "last_price": 298.69,
-      "market_value": 238653.31,
+      "last_price": 294.85,
+      "market_value": 235585.15,
       "symbol": "ENGROH",
       "units": 799,
-      "unrealized_pct": 9.65,
-      "unrealized_pnl": 20997.72
+      "unrealized_pct": 8.24,
+      "unrealized_pnl": 17929.56
     },
     "realized_pnl": 117850.24,
     "symbol": "ENGROH",
-    "total_return_pct": 138.85,
+    "total_return_pct": 135.78,
     "trades": [
       {
         "action": "BUY",
@@ -2221,22 +2238,22 @@
   "FCCL": {
     "capital_start": 100000.0,
     "cash": 20.85,
-    "equity": 249100.53,
+    "equity": 256978.05,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-02",
       "buy_price": 53.81,
       "cost": 224280.08,
-      "last_price": 59.76,
-      "market_value": 249079.68,
+      "last_price": 61.65,
+      "market_value": 256957.2,
       "symbol": "FCCL",
       "units": 4168,
-      "unrealized_pct": 11.06,
-      "unrealized_pnl": 24799.6
+      "unrealized_pct": 14.57,
+      "unrealized_pnl": 32677.12
     },
     "realized_pnl": 124300.93,
     "symbol": "FCCL",
-    "total_return_pct": 149.1,
+    "total_return_pct": 156.98,
     "trades": [
       {
         "action": "BUY",
@@ -2431,22 +2448,22 @@
   "FFC": {
     "capital_start": 100000.0,
     "cash": 493.92,
-    "equity": 379601.37,
+    "equity": 378252.07,
     "in_position": true,
     "position": {
       "buy_date": "2026-10-30",
       "buy_price": 559.49,
       "cost": 366465.95,
-      "last_price": 578.79,
-      "market_value": 379107.45,
+      "last_price": 576.73,
+      "market_value": 377758.15,
       "symbol": "FFC",
       "units": 655,
-      "unrealized_pct": 3.45,
-      "unrealized_pnl": 12641.5
+      "unrealized_pct": 3.08,
+      "unrealized_pnl": 11292.2
     },
     "realized_pnl": 266959.87,
     "symbol": "FFC",
-    "total_return_pct": 279.6,
+    "total_return_pct": 278.25,
     "trades": [
       {
         "action": "BUY",
@@ -2659,22 +2676,22 @@
   "FFL": {
     "capital_start": 100000.0,
     "cash": 11.64,
-    "equity": 153934.08,
+    "equity": 150839.66,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-13",
       "buy_price": 14.79,
       "cost": 147633.78,
-      "last_price": 15.42,
-      "market_value": 153922.44,
+      "last_price": 15.11,
+      "market_value": 150828.02,
       "symbol": "FFL",
       "units": 9982,
-      "unrealized_pct": 4.26,
-      "unrealized_pnl": 6288.66
+      "unrealized_pct": 2.16,
+      "unrealized_pnl": 3194.24
     },
     "realized_pnl": 47645.42,
     "symbol": "FFL",
-    "total_return_pct": 53.93,
+    "total_return_pct": 50.84,
     "trades": [
       {
         "action": "BUY",
@@ -2904,13 +2921,13 @@
   },
   "GAL": {
     "capital_start": 100000.0,
-    "cash": 766561.34,
-    "equity": 766561.34,
+    "cash": 754432.3,
+    "equity": 754432.3,
     "in_position": false,
     "position": null,
-    "realized_pnl": 666561.34,
+    "realized_pnl": 654432.3,
     "symbol": "GAL",
-    "total_return_pct": 666.56,
+    "total_return_pct": 654.43,
     "trades": [
       {
         "action": "BUY",
@@ -3068,10 +3085,10 @@
         "buy_date": "2026-11-06",
         "buy_price": 558.47,
         "date": "2026-12-02",
-        "pnl": -33609.04,
-        "pnl_pct": -4.2,
-        "price": 535.0,
-        "proceeds": 766120.0,
+        "pnl": -45738.08,
+        "pnl_pct": -5.72,
+        "price": 526.53,
+        "proceeds": 753990.96,
         "units": 1432
       }
     ],
@@ -3080,22 +3097,22 @@
   "GGL": {
     "capital_start": 100000.0,
     "cash": 2.89,
-    "equity": 278511.17,
+    "equity": 268119.07,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-16",
       "buy_price": 19.89,
       "cost": 243175.14,
-      "last_price": 22.78,
-      "market_value": 278508.28,
+      "last_price": 21.93,
+      "market_value": 268116.18,
       "symbol": "GGL",
       "units": 12226,
-      "unrealized_pct": 14.53,
-      "unrealized_pnl": 35333.14
+      "unrealized_pct": 10.26,
+      "unrealized_pnl": 24941.04
     },
     "realized_pnl": 143178.03,
     "symbol": "GGL",
-    "total_return_pct": 178.51,
+    "total_return_pct": 168.12,
     "trades": [
       {
         "action": "BUY",
@@ -3308,22 +3325,22 @@
   "GHNI": {
     "capital_start": 100000.0,
     "cash": 733.7,
-    "equity": 478261.7,
+    "equity": 472442.32,
     "in_position": true,
     "position": {
       "buy_date": "2026-10-30",
       "buy_price": 1151.44,
       "cost": 453667.36,
-      "last_price": 1212.0,
-      "market_value": 477528.0,
+      "last_price": 1197.23,
+      "market_value": 471708.62,
       "symbol": "GHNI",
       "units": 394,
-      "unrealized_pct": 5.26,
-      "unrealized_pnl": 23860.64
+      "unrealized_pct": 3.98,
+      "unrealized_pnl": 18041.26
     },
     "realized_pnl": 354401.06,
     "symbol": "GHNI",
-    "total_return_pct": 378.26,
+    "total_return_pct": 372.44,
     "trades": [
       {
         "action": "BUY",
@@ -3518,22 +3535,22 @@
   "HCAR": {
     "capital_start": 100000.0,
     "cash": 87.7,
-    "equity": 72848.5,
+    "equity": 72117.2,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-13",
       "buy_price": 205.26,
       "cost": 72867.3,
-      "last_price": 204.96,
-      "market_value": 72760.8,
+      "last_price": 202.9,
+      "market_value": 72029.5,
       "symbol": "HCAR",
       "units": 355,
-      "unrealized_pct": -0.15,
-      "unrealized_pnl": -106.5
+      "unrealized_pct": -1.15,
+      "unrealized_pnl": -837.8
     },
     "realized_pnl": -27045.0,
     "symbol": "HCAR",
-    "total_return_pct": -27.15,
+    "total_return_pct": -27.88,
     "trades": [
       {
         "action": "BUY",
@@ -3800,22 +3817,22 @@
   "HUBC": {
     "capital_start": 100000.0,
     "cash": 125.21,
-    "equity": 175161.37,
+    "equity": 175236.25,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-06",
       "buy_price": 201.61,
       "cost": 167739.52,
-      "last_price": 210.38,
-      "market_value": 175036.16,
+      "last_price": 210.47,
+      "market_value": 175111.04,
       "symbol": "HUBC",
       "units": 832,
-      "unrealized_pct": 4.35,
-      "unrealized_pnl": 7296.64
+      "unrealized_pct": 4.39,
+      "unrealized_pnl": 7371.52
     },
     "realized_pnl": 67864.73,
     "symbol": "HUBC",
-    "total_return_pct": 75.16,
+    "total_return_pct": 75.24,
     "trades": [
       {
         "action": "BUY",
@@ -4082,22 +4099,22 @@
   "LUCK": {
     "capital_start": 100000.0,
     "cash": 449.75,
-    "equity": 42717.24,
+    "equity": 42857.63,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-10",
       "buy_price": 451.11,
       "cost": 45562.11,
-      "last_price": 418.49,
-      "market_value": 42267.49,
+      "last_price": 419.88,
+      "market_value": 42407.88,
       "symbol": "LUCK",
       "units": 101,
-      "unrealized_pct": -7.23,
-      "unrealized_pnl": -3294.62
+      "unrealized_pct": -6.92,
+      "unrealized_pnl": -3154.23
     },
     "realized_pnl": -53988.14,
     "symbol": "LUCK",
-    "total_return_pct": -57.28,
+    "total_return_pct": -57.14,
     "trades": [
       {
         "action": "BUY",
@@ -4292,22 +4309,22 @@
   "MARI": {
     "capital_start": 100000.0,
     "cash": 58.5,
-    "equity": 17381.7,
+    "equity": 17346.18,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-04",
       "buy_price": 658.42,
       "cost": 15802.08,
-      "last_price": 721.8,
-      "market_value": 17323.2,
+      "last_price": 720.32,
+      "market_value": 17287.68,
       "symbol": "MARI",
       "units": 24,
-      "unrealized_pct": 9.63,
-      "unrealized_pnl": 1521.12
+      "unrealized_pct": 9.4,
+      "unrealized_pnl": 1485.6
     },
     "realized_pnl": -84139.42,
     "symbol": "MARI",
-    "total_return_pct": -82.62,
+    "total_return_pct": -82.65,
     "trades": [
       {
         "action": "BUY",
@@ -4592,22 +4609,22 @@
   "MEBL": {
     "capital_start": 100000.0,
     "cash": 20.44,
-    "equity": 232754.04,
+    "equity": 224821.0,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-11",
       "buy_price": 563.92,
       "cost": 239102.08,
-      "last_price": 548.9,
-      "market_value": 232733.6,
+      "last_price": 530.19,
+      "market_value": 224800.56,
       "symbol": "MEBL",
       "units": 424,
-      "unrealized_pct": -2.66,
-      "unrealized_pnl": -6368.48
+      "unrealized_pct": -5.98,
+      "unrealized_pnl": -14301.52
     },
     "realized_pnl": 139122.52,
     "symbol": "MEBL",
-    "total_return_pct": 132.75,
+    "total_return_pct": 124.82,
     "trades": [
       {
         "action": "BUY",
@@ -4784,22 +4801,22 @@
   "MLCF": {
     "capital_start": 100000.0,
     "cash": 7.03,
-    "equity": 209684.95,
+    "equity": 214326.31,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-05",
       "buy_price": 102.09,
       "cost": 203363.28,
-      "last_price": 105.26,
-      "market_value": 209677.92,
+      "last_price": 107.59,
+      "market_value": 214319.28,
       "symbol": "MLCF",
       "units": 1992,
-      "unrealized_pct": 3.11,
-      "unrealized_pnl": 6314.64
+      "unrealized_pct": 5.39,
+      "unrealized_pnl": 10956.0
     },
     "realized_pnl": 103370.31,
     "symbol": "MLCF",
-    "total_return_pct": 109.68,
+    "total_return_pct": 114.33,
     "trades": [
       {
         "action": "BUY",
@@ -5385,22 +5402,22 @@
   "NML": {
     "capital_start": 100000.0,
     "cash": 29.06,
-    "equity": 181009.11,
+    "equity": 178992.85,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-10",
       "buy_price": 136.39,
       "cost": 188354.59,
-      "last_price": 131.05,
-      "market_value": 180980.05,
+      "last_price": 129.59,
+      "market_value": 178963.79,
       "symbol": "NML",
       "units": 1381,
-      "unrealized_pct": -3.92,
-      "unrealized_pnl": -7374.54
+      "unrealized_pct": -4.99,
+      "unrealized_pnl": -9390.8
     },
     "realized_pnl": 88383.65,
     "symbol": "NML",
-    "total_return_pct": 81.01,
+    "total_return_pct": 78.99,
     "trades": [
       {
         "action": "BUY",
@@ -5841,13 +5858,13 @@
   },
   "OGDC": {
     "capital_start": 100000.0,
-    "cash": 158215.61,
-    "equity": 158215.61,
+    "cash": 158487.5,
+    "equity": 158487.5,
     "in_position": false,
     "position": null,
-    "realized_pnl": 58215.61,
+    "realized_pnl": 58487.5,
     "symbol": "OGDC",
-    "total_return_pct": 58.22,
+    "total_return_pct": 58.49,
     "trades": [
       {
         "action": "BUY",
@@ -6059,10 +6076,10 @@
         "buy_date": "2026-11-10",
         "buy_price": 317.02,
         "date": "2026-12-02",
-        "pnl": -4652.91,
-        "pnl_pct": -2.86,
-        "price": 307.95,
-        "proceeds": 157978.35,
+        "pnl": -4381.02,
+        "pnl_pct": -2.69,
+        "price": 308.48,
+        "proceeds": 158250.24,
         "units": 513
       }
     ],
@@ -6070,13 +6087,13 @@
   },
   "PAEL": {
     "capital_start": 100000.0,
-    "cash": 108619.85,
-    "equity": 108619.85,
+    "cash": 107917.17,
+    "equity": 107917.17,
     "in_position": false,
     "position": null,
-    "realized_pnl": 8619.85,
+    "realized_pnl": 7917.17,
     "symbol": "PAEL",
-    "total_return_pct": 8.62,
+    "total_return_pct": 7.92,
     "trades": [
       {
         "action": "BUY",
@@ -6378,10 +6395,10 @@
         "buy_date": "2026-11-12",
         "buy_price": 35.8,
         "date": "2026-12-02",
-        "pnl": -5749.2,
-        "pnl_pct": -5.03,
-        "price": 34.0,
-        "proceeds": 108596.0,
+        "pnl": -6451.88,
+        "pnl_pct": -5.64,
+        "price": 33.78,
+        "proceeds": 107893.32,
         "units": 3194
       }
     ],
@@ -6390,22 +6407,22 @@
   "PPL": {
     "capital_start": 100000.0,
     "cash": 41.11,
-    "equity": 94512.11,
+    "equity": 93007.11,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-12",
       "buy_price": 221.81,
       "cost": 95378.3,
-      "last_price": 219.7,
-      "market_value": 94471.0,
+      "last_price": 216.2,
+      "market_value": 92966.0,
       "symbol": "PPL",
       "units": 430,
-      "unrealized_pct": -0.95,
-      "unrealized_pnl": -907.3
+      "unrealized_pct": -2.53,
+      "unrealized_pnl": -2412.3
     },
     "realized_pnl": -4580.59,
     "symbol": "PPL",
-    "total_return_pct": -5.49,
+    "total_return_pct": -6.99,
     "trades": [
       {
         "action": "BUY",
@@ -7521,22 +7538,22 @@
   "SEARL": {
     "capital_start": 100000.0,
     "cash": 12.45,
-    "equity": 121170.69,
+    "equity": 118429.35,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-12",
       "buy_price": 79.53,
       "cost": 119135.94,
-      "last_price": 80.88,
-      "market_value": 121158.24,
+      "last_price": 79.05,
+      "market_value": 118416.9,
       "symbol": "SEARL",
       "units": 1498,
-      "unrealized_pct": 1.7,
-      "unrealized_pnl": 2022.3
+      "unrealized_pct": -0.6,
+      "unrealized_pnl": -719.04
     },
     "realized_pnl": 19148.39,
     "symbol": "SEARL",
-    "total_return_pct": 21.17,
+    "total_return_pct": 18.43,
     "trades": [
       {
         "action": "BUY",
@@ -8140,22 +8157,22 @@
   "SSGC": {
     "capital_start": 100000.0,
     "cash": 5.08,
-    "equity": 276860.4,
+    "equity": 273811.83,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-12",
       "buy_price": 23.87,
       "cost": 269516.17,
-      "last_price": 24.52,
-      "market_value": 276855.32,
+      "last_price": 24.25,
+      "market_value": 273806.75,
       "symbol": "SSGC",
       "units": 11291,
-      "unrealized_pct": 2.72,
-      "unrealized_pnl": 7339.15
+      "unrealized_pct": 1.59,
+      "unrealized_pnl": 4290.58
     },
     "realized_pnl": 169521.25,
     "symbol": "SSGC",
-    "total_return_pct": 176.86,
+    "total_return_pct": 173.81,
     "trades": [
       {
         "action": "BUY",
@@ -8615,22 +8632,22 @@
   "TREET": {
     "capital_start": 100000.0,
     "cash": 16.97,
-    "equity": 96902.99,
+    "equity": 93873.15,
     "in_position": true,
     "position": {
       "buy_date": "2026-10-13",
       "buy_price": 23.87,
       "cost": 82184.41,
-      "last_price": 28.14,
-      "market_value": 96886.02,
+      "last_price": 27.26,
+      "market_value": 93856.18,
       "symbol": "TREET",
       "units": 3443,
-      "unrealized_pct": 17.89,
-      "unrealized_pnl": 14701.61
+      "unrealized_pct": 14.2,
+      "unrealized_pnl": 11671.77
     },
     "realized_pnl": -17798.62,
     "symbol": "TREET",
-    "total_return_pct": -3.1,
+    "total_return_pct": -6.13,
     "trades": [
       {
         "action": "BUY",
