@@ -1,268 +1,250 @@
 {
   "AIRLINK": {
     "capital_start": 100000.0,
-    "cash": 170575.77,
-    "equity": 170575.77,
+    "cash": 170904.29,
+    "equity": 170904.29,
     "in_position": false,
     "position": null,
-    "realized_pnl": 70575.77,
+    "realized_pnl": 70904.29,
     "symbol": "AIRLINK",
-    "total_return_pct": 70.58,
+    "total_return_pct": 70.9,
     "trades": [
       {
         "action": "BUY",
-        "cost": 99973.12,
-        "date": "2024-01-29",
-        "price": 60.08,
-        "units": 1664
-      },
-      {
-        "action": "SELL",
-        "buy_date": "2024-01-29",
-        "buy_price": 60.08,
-        "date": "2024-02-02",
-        "pnl": -216.32,
-        "pnl_pct": -0.22,
-        "price": 59.95,
-        "proceeds": 99756.8,
-        "units": 1664
-      },
-      {
-        "action": "BUY",
-        "cost": 99736.61,
+        "cost": 99975.93,
         "date": "2024-02-09",
         "price": 59.83,
-        "units": 1667
+        "units": 1671
       },
       {
         "action": "SELL",
         "buy_date": "2024-02-09",
         "buy_price": 59.83,
         "date": "2024-02-14",
-        "pnl": -2750.55,
+        "pnl": -2757.15,
         "pnl_pct": -2.76,
         "price": 58.18,
-        "proceeds": 96986.06,
-        "units": 1667
+        "proceeds": 97218.78,
+        "units": 1671
       },
       {
         "action": "BUY",
-        "cost": 97017.76,
+        "cost": 97196.98,
         "date": "2024-02-28",
         "price": 59.74,
-        "units": 1624
+        "units": 1627
       },
       {
         "action": "SELL",
         "buy_date": "2024-02-28",
         "buy_price": 59.74,
         "date": "2024-09-23",
-        "pnl": 117155.36,
+        "pnl": 117371.78,
         "pnl_pct": 120.76,
         "price": 131.88,
-        "proceeds": 214173.12,
-        "units": 1624
+        "proceeds": 214568.76,
+        "units": 1627
       },
       {
         "action": "BUY",
-        "cost": 214069.05,
+        "cost": 214498.62,
         "date": "2024-10-08",
         "price": 143.19,
-        "units": 1495
+        "units": 1498
       },
       {
         "action": "SELL",
         "buy_date": "2024-10-08",
         "buy_price": 143.19,
         "date": "2024-10-30",
-        "pnl": -31350.15,
+        "pnl": -31413.06,
         "pnl_pct": -14.64,
         "price": 122.22,
-        "proceeds": 182718.9,
-        "units": 1495
+        "proceeds": 183085.56,
+        "units": 1498
       },
       {
         "action": "BUY",
-        "cost": 182789.01,
+        "cost": 183073.95,
         "date": "2024-12-02",
         "price": 142.47,
-        "units": 1283
+        "units": 1285
       },
       {
         "action": "SELL",
         "buy_date": "2024-12-02",
         "buy_price": 142.47,
         "date": "2025-01-24",
-        "pnl": 74773.24,
+        "pnl": 74889.8,
         "pnl_pct": 40.91,
         "price": 200.75,
-        "proceeds": 257562.25,
-        "units": 1283
+        "proceeds": 257963.75,
+        "units": 1285
       },
       {
         "action": "BUY",
-        "cost": 257462.93,
+        "cost": 258003.44,
         "date": "2025-04-21",
         "price": 180.17,
-        "units": 1429
+        "units": 1432
       },
       {
         "action": "SELL",
         "buy_date": "2025-04-21",
         "buy_price": 180.17,
         "date": "2025-04-28",
-        "pnl": -22278.11,
+        "pnl": -22324.88,
         "pnl_pct": -8.65,
         "price": 164.58,
-        "proceeds": 235184.82,
-        "units": 1429
+        "proceeds": 235678.56,
+        "units": 1432
       },
       {
         "action": "BUY",
-        "cost": 235213.8,
+        "cost": 235686.75,
         "date": "2025-05-27",
         "price": 157.65,
-        "units": 1492
+        "units": 1495
       },
       {
         "action": "SELL",
         "buy_date": "2025-05-27",
         "buy_price": 157.65,
         "date": "2025-06-02",
-        "pnl": -4729.64,
+        "pnl": -4739.15,
         "pnl_pct": -2.01,
         "price": 154.48,
-        "proceeds": 230484.16,
-        "units": 1492
+        "proceeds": 230947.6,
+        "units": 1495
       },
       {
         "action": "BUY",
-        "cost": 230599.17,
+        "cost": 230903.19,
         "date": "2025-07-07",
         "price": 152.01,
-        "units": 1517
+        "units": 1519
       },
       {
         "action": "SELL",
         "buy_date": "2025-07-07",
         "buy_price": 152.01,
         "date": "2025-07-15",
-        "pnl": -11589.88,
+        "pnl": -11605.16,
         "pnl_pct": -5.03,
         "price": 144.37,
-        "proceeds": 219009.29,
-        "units": 1517
+        "proceeds": 219298.03,
+        "units": 1519
       },
       {
         "action": "BUY",
-        "cost": 218928.64,
+        "cost": 219269.12,
         "date": "2025-08-18",
         "price": 170.24,
-        "units": 1286
+        "units": 1288
       },
       {
         "action": "SELL",
         "buy_date": "2025-08-18",
         "buy_price": 170.24,
         "date": "2025-10-14",
-        "pnl": -17425.3,
+        "pnl": -17452.4,
         "pnl_pct": -7.96,
         "price": 156.69,
-        "proceeds": 201503.34,
-        "units": 1286
+        "proceeds": 201816.72,
+        "units": 1288
       },
       {
         "action": "BUY",
-        "cost": 201543.36,
+        "cost": 201881.52,
         "date": "2025-10-24",
         "price": 169.08,
-        "units": 1192
+        "units": 1194
       },
       {
         "action": "SELL",
         "buy_date": "2025-10-24",
         "buy_price": 169.08,
         "date": "2025-11-26",
-        "pnl": 977.44,
+        "pnl": 979.08,
         "pnl_pct": 0.48,
         "price": 169.9,
-        "proceeds": 202520.8,
-        "units": 1192
+        "proceeds": 202860.6,
+        "units": 1194
       },
       {
         "action": "BUY",
-        "cost": 202397.16,
+        "cost": 202919.7,
         "date": "2025-12-03",
         "price": 174.18,
-        "units": 1162
+        "units": 1165
       },
       {
         "action": "SELL",
         "buy_date": "2025-12-03",
         "buy_price": 174.18,
         "date": "2025-12-15",
-        "pnl": -267.26,
+        "pnl": -267.95,
         "pnl_pct": -0.13,
         "price": 173.95,
-        "proceeds": 202129.9,
-        "units": 1162
+        "proceeds": 202651.75,
+        "units": 1165
       },
       {
         "action": "BUY",
-        "cost": 202202.7,
+        "cost": 202572.02,
         "date": "2026-01-07",
         "price": 184.66,
-        "units": 1095
+        "units": 1097
       },
       {
         "action": "SELL",
         "buy_date": "2026-01-07",
         "buy_price": 184.66,
         "date": "2026-02-16",
-        "pnl": -15636.6,
+        "pnl": -15665.16,
         "pnl_pct": -7.73,
         "price": 170.38,
-        "proceeds": 186566.1,
-        "units": 1095
+        "proceeds": 186906.86,
+        "units": 1097
       },
       {
         "action": "BUY",
-        "cost": 186610.6,
+        "cost": 186908.7,
         "date": "2026-04-17",
         "price": 149.05,
-        "units": 1252
+        "units": 1254
       },
       {
         "action": "SELL",
         "buy_date": "2026-04-17",
         "buy_price": 149.05,
         "date": "2026-05-04",
-        "pnl": -19581.28,
+        "pnl": -19612.56,
         "pnl_pct": -10.49,
         "price": 133.41,
-        "proceeds": 167029.32,
-        "units": 1252
+        "proceeds": 167296.14,
+        "units": 1254
       },
       {
         "action": "BUY",
-        "cost": 166994.52,
+        "cost": 167294.6,
         "date": "2026-05-12",
         "price": 150.04,
-        "units": 1113
+        "units": 1115
       },
       {
         "action": "SELL",
         "buy_date": "2026-05-12",
         "buy_price": 150.04,
         "date": "2026-07-10",
-        "pnl": 3494.82,
+        "pnl": 3501.1,
         "pnl_pct": 2.09,
         "price": 153.18,
-        "proceeds": 170489.34,
-        "units": 1113
+        "proceeds": 170795.7,
+        "units": 1115
       }
     ],
-    "trades_count": 28
+    "trades_count": 26
   },
   "ATRL": {
     "capital_start": 100000.0,
@@ -1484,22 +1466,22 @@
   "EFERT": {
     "capital_start": 100000.0,
     "cash": 146.04,
-    "equity": 162614.84,
+    "equity": 162592.94,
     "in_position": true,
     "position": {
       "buy_date": "2026-09-07",
       "buy_price": 189.52,
       "cost": 138349.6,
-      "last_price": 222.56,
-      "market_value": 162468.8,
+      "last_price": 222.53,
+      "market_value": 162446.9,
       "symbol": "EFERT",
       "units": 730,
-      "unrealized_pct": 17.43,
-      "unrealized_pnl": 24119.2
+      "unrealized_pct": 17.42,
+      "unrealized_pnl": 24097.3
     },
     "realized_pnl": 38495.64,
     "symbol": "EFERT",
-    "total_return_pct": 62.61,
+    "total_return_pct": 62.59,
     "trades": [
       {
         "action": "BUY",
@@ -1712,22 +1694,22 @@
   "ENGROH": {
     "capital_start": 100000.0,
     "cash": 102.17,
-    "equity": 259686.3,
+    "equity": 258005.27,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-06",
       "buy_price": 272.41,
       "cost": 237269.11,
-      "last_price": 298.03,
-      "market_value": 259584.13,
+      "last_price": 296.1,
+      "market_value": 257903.1,
       "symbol": "ENGROH",
       "units": 871,
-      "unrealized_pct": 9.4,
-      "unrealized_pnl": 22315.02
+      "unrealized_pct": 8.7,
+      "unrealized_pnl": 20633.99
     },
     "realized_pnl": 137371.28,
     "symbol": "ENGROH",
-    "total_return_pct": 159.69,
+    "total_return_pct": 158.01,
     "trades": [
       {
         "action": "BUY",
@@ -1921,355 +1903,355 @@
   },
   "FABL": {
     "capital_start": 100000.0,
-    "cash": 190625.68,
-    "equity": 190625.68,
+    "cash": 197332.04,
+    "equity": 197332.04,
     "in_position": false,
     "position": null,
-    "realized_pnl": 90625.68,
+    "realized_pnl": 97332.04,
     "symbol": "FABL",
-    "total_return_pct": 90.63,
+    "total_return_pct": 97.33,
     "trades": [
       {
         "action": "BUY",
-        "cost": 99996.13,
-        "date": "2024-01-26",
-        "price": 33.41,
-        "units": 2993
+        "cost": 99972.46,
+        "date": "2024-01-29",
+        "price": 32.27,
+        "units": 3098
       },
       {
         "action": "SELL",
-        "buy_date": "2024-01-26",
-        "buy_price": 33.41,
+        "buy_date": "2024-01-29",
+        "buy_price": 32.27,
         "date": "2024-02-01",
-        "pnl": -1795.8,
-        "pnl_pct": -1.8,
+        "pnl": 1672.92,
+        "pnl_pct": 1.67,
         "price": 32.81,
-        "proceeds": 98200.33,
-        "units": 2993
+        "proceeds": 101645.38,
+        "units": 3098
       },
       {
         "action": "BUY",
-        "cost": 98200.2,
+        "cost": 101639.25,
         "date": "2024-03-29",
         "price": 34.05,
-        "units": 2884
+        "units": 2985
       },
       {
         "action": "SELL",
         "buy_date": "2024-03-29",
         "buy_price": 34.05,
         "date": "2024-05-13",
-        "pnl": 13525.96,
+        "pnl": 13999.65,
         "pnl_pct": 13.77,
         "price": 38.74,
-        "proceeds": 111726.16,
-        "units": 2884
+        "proceeds": 115638.9,
+        "units": 2985
       },
       {
         "action": "BUY",
-        "cost": 111728.4,
+        "cost": 115636.92,
         "date": "2024-05-16",
         "price": 39.48,
-        "units": 2830
+        "units": 2929
       },
       {
         "action": "SELL",
         "buy_date": "2024-05-16",
         "buy_price": 39.48,
         "date": "2024-08-01",
-        "pnl": 26573.7,
+        "pnl": 27503.31,
         "pnl_pct": 23.78,
         "price": 48.87,
-        "proceeds": 138302.1,
-        "units": 2830
+        "proceeds": 143140.23,
+        "units": 2929
       },
       {
         "action": "BUY",
-        "cost": 138264.0,
+        "cost": 143152.62,
         "date": "2024-09-02",
         "price": 49.38,
-        "units": 2800
+        "units": 2899
       },
       {
         "action": "SELL",
         "buy_date": "2024-09-02",
         "buy_price": 49.38,
         "date": "2024-09-10",
-        "pnl": -5376.0,
+        "pnl": -5566.08,
         "pnl_pct": -3.89,
         "price": 47.46,
-        "proceeds": 132888.0,
-        "units": 2800
+        "proceeds": 137586.54,
+        "units": 2899
       },
       {
         "action": "BUY",
-        "cost": 132879.68,
+        "cost": 137582.5,
         "date": "2024-10-11",
         "price": 50.03,
-        "units": 2656
+        "units": 2750
       },
       {
         "action": "SELL",
         "buy_date": "2024-10-11",
         "buy_price": 50.03,
         "date": "2024-11-07",
-        "pnl": -5524.48,
+        "pnl": -5720.0,
         "pnl_pct": -4.16,
         "price": 47.95,
-        "proceeds": 127355.2,
-        "units": 2656
+        "proceeds": 131862.5,
+        "units": 2750
       },
       {
         "action": "BUY",
-        "cost": 127399.26,
+        "cost": 131844.52,
         "date": "2024-11-26",
         "price": 47.29,
-        "units": 2694
+        "units": 2788
       },
       {
         "action": "SELL",
         "buy_date": "2024-11-26",
         "buy_price": 47.29,
         "date": "2024-11-29",
-        "pnl": 646.56,
+        "pnl": 669.12,
         "pnl_pct": 0.51,
         "price": 47.53,
-        "proceeds": 128045.82,
-        "units": 2694
+        "proceeds": 132513.64,
+        "units": 2788
       },
       {
         "action": "BUY",
-        "cost": 128025.8,
+        "cost": 132550.02,
         "date": "2024-12-10",
         "price": 48.13,
-        "units": 2660
+        "units": 2754
       },
       {
         "action": "SELL",
         "buy_date": "2024-12-10",
         "buy_price": 48.13,
         "date": "2024-12-13",
-        "pnl": -2447.2,
+        "pnl": -2533.68,
         "pnl_pct": -1.91,
         "price": 47.21,
-        "proceeds": 125578.6,
-        "units": 2660
+        "proceeds": 130016.34,
+        "units": 2754
       },
       {
         "action": "BUY",
-        "cost": 125559.86,
+        "cost": 130018.18,
         "date": "2025-01-03",
         "price": 48.46,
-        "units": 2591
+        "units": 2683
       },
       {
         "action": "SELL",
         "buy_date": "2025-01-03",
         "buy_price": 48.46,
         "date": "2025-01-10",
-        "pnl": -1554.6,
+        "pnl": -1609.8,
         "pnl_pct": -1.24,
         "price": 47.86,
-        "proceeds": 124005.26,
-        "units": 2591
+        "proceeds": 128408.38,
+        "units": 2683
       },
       {
         "action": "BUY",
-        "cost": 124015.68,
+        "cost": 128372.44,
         "date": "2025-01-15",
         "price": 50.66,
-        "units": 2448
+        "units": 2534
       },
       {
         "action": "SELL",
         "buy_date": "2025-01-15",
         "buy_price": 50.66,
         "date": "2025-02-17",
-        "pnl": -4528.8,
+        "pnl": -4687.9,
         "pnl_pct": -3.65,
         "price": 48.81,
-        "proceeds": 119486.88,
-        "units": 2448
+        "proceeds": 123684.54,
+        "units": 2534
       },
       {
         "action": "BUY",
-        "cost": 119518.98,
+        "cost": 123679.78,
         "date": "2025-02-24",
         "price": 52.01,
-        "units": 2298
+        "units": 2378
       },
       {
         "action": "SELL",
         "buy_date": "2025-02-24",
         "buy_price": 52.01,
         "date": "2025-03-20",
-        "pnl": -8778.36,
+        "pnl": -9083.96,
         "pnl_pct": -7.34,
         "price": 48.19,
-        "proceeds": 110740.62,
-        "units": 2298
+        "proceeds": 114595.82,
+        "units": 2378
       },
       {
         "action": "BUY",
-        "cost": 110723.31,
+        "cost": 114600.78,
         "date": "2025-05-20",
         "price": 47.87,
-        "units": 2313
+        "units": 2394
       },
       {
         "action": "SELL",
         "buy_date": "2025-05-20",
         "buy_price": 47.87,
         "date": "2025-08-11",
-        "pnl": 68927.4,
+        "pnl": 71341.2,
         "pnl_pct": 62.25,
         "price": 77.67,
-        "proceeds": 179650.71,
-        "units": 2313
+        "proceeds": 185941.98,
+        "units": 2394
       },
       {
         "action": "BUY",
-        "cost": 179658.27,
+        "cost": 185941.14,
         "date": "2025-08-15",
         "price": 79.53,
-        "units": 2259
+        "units": 2338
       },
       {
         "action": "SELL",
         "buy_date": "2025-08-15",
         "buy_price": 79.53,
         "date": "2025-09-01",
-        "pnl": -406.62,
+        "pnl": -420.84,
         "pnl_pct": -0.23,
         "price": 79.35,
-        "proceeds": 179251.65,
-        "units": 2259
+        "proceeds": 185520.3,
+        "units": 2338
       },
       {
         "action": "BUY",
-        "cost": 179202.27,
+        "cost": 185501.28,
         "date": "2025-09-30",
         "price": 91.29,
-        "units": 1963
+        "units": 2032
       },
       {
         "action": "SELL",
         "buy_date": "2025-09-30",
         "buy_price": 91.29,
         "date": "2025-10-31",
-        "pnl": -7145.32,
+        "pnl": -7396.48,
         "pnl_pct": -3.99,
         "price": 87.65,
-        "proceeds": 172056.95,
-        "units": 1963
+        "proceeds": 178104.8,
+        "units": 2032
       },
       {
         "action": "BUY",
-        "cost": 172032.48,
+        "cost": 178146.72,
         "date": "2025-12-04",
         "price": 92.64,
-        "units": 1857
+        "units": 1923
       },
       {
         "action": "SELL",
         "buy_date": "2025-12-04",
         "buy_price": 92.64,
         "date": "2026-02-11",
-        "pnl": 10696.32,
+        "pnl": 11076.48,
         "pnl_pct": 6.22,
         "price": 98.4,
-        "proceeds": 182728.8,
-        "units": 1857
+        "proceeds": 189223.2,
+        "units": 1923
       },
       {
         "action": "BUY",
-        "cost": 182810.31,
+        "cost": 189201.02,
         "date": "2026-04-13",
         "price": 90.01,
-        "units": 2031
+        "units": 2102
       },
       {
         "action": "SELL",
         "buy_date": "2026-04-13",
         "buy_price": 90.01,
         "date": "2026-05-05",
-        "pnl": -5077.5,
+        "pnl": -5255.0,
         "pnl_pct": -2.78,
         "price": 87.51,
-        "proceeds": 177732.81,
-        "units": 2031
+        "proceeds": 183946.02,
+        "units": 2102
       },
       {
         "action": "BUY",
-        "cost": 177677.54,
+        "cost": 183936.94,
         "date": "2026-05-11",
         "price": 89.42,
-        "units": 1987
+        "units": 2057
       },
       {
         "action": "SELL",
         "buy_date": "2026-05-11",
         "buy_price": 89.42,
         "date": "2026-05-15",
-        "pnl": -3099.72,
+        "pnl": -3208.92,
         "pnl_pct": -1.74,
         "price": 87.86,
-        "proceeds": 174577.82,
-        "units": 1987
+        "proceeds": 180728.02,
+        "units": 2057
       },
       {
         "action": "BUY",
-        "cost": 174556.35,
+        "cost": 180690.63,
         "date": "2026-06-02",
         "price": 90.21,
-        "units": 1935
+        "units": 2003
       },
       {
         "action": "SELL",
         "buy_date": "2026-06-02",
         "buy_price": 90.21,
         "date": "2026-08-18",
-        "pnl": 15905.7,
+        "pnl": 16464.66,
         "pnl_pct": 9.11,
         "price": 98.43,
-        "proceeds": 190462.05,
-        "units": 1935
+        "proceeds": 197155.29,
+        "units": 2003
       },
       {
         "action": "BUY",
-        "cost": 190529.43,
+        "cost": 197238.86,
         "date": "2026-11-06",
         "price": 91.91,
-        "units": 2073
+        "units": 2146
       },
       {
         "action": "SELL",
         "buy_date": "2026-11-06",
         "buy_price": 91.91,
         "date": "2026-12-02",
-        "pnl": 3233.88,
+        "pnl": 3347.76,
         "pnl_pct": 1.7,
         "price": 93.47,
-        "proceeds": 193763.31,
-        "units": 2073
+        "proceeds": 200586.62,
+        "units": 2146
       },
       {
         "action": "BUY",
-        "cost": 193690.56,
+        "cost": 200514.6,
         "date": "2026-12-16",
         "price": 93.48,
-        "units": 2072
+        "units": 2145
       },
       {
         "action": "SELL",
         "buy_date": "2026-12-16",
         "buy_price": 93.48,
         "date": "2026-12-21",
-        "pnl": -3149.44,
+        "pnl": -3260.4,
         "pnl_pct": -1.63,
         "price": 91.96,
-        "proceeds": 190541.12,
-        "units": 2072
+        "proceeds": 197254.2,
+        "units": 2145
       }
     ],
     "trades_count": 38
@@ -2470,22 +2452,22 @@
   "FFC": {
     "capital_start": 100000.0,
     "cash": 535.74,
-    "equity": 397833.81,
+    "equity": 396862.32,
     "in_position": true,
     "position": {
       "buy_date": "2026-10-30",
       "buy_price": 559.49,
       "cost": 385488.61,
-      "last_price": 576.63,
-      "market_value": 397298.07,
+      "last_price": 575.22,
+      "market_value": 396326.58,
       "symbol": "FFC",
       "units": 689,
-      "unrealized_pct": 3.06,
-      "unrealized_pnl": 11809.46
+      "unrealized_pct": 2.81,
+      "unrealized_pnl": 10837.97
     },
     "realized_pnl": 286024.35,
     "symbol": "FFC",
-    "total_return_pct": 297.83,
+    "total_return_pct": 296.86,
     "trades": [
       {
         "action": "BUY",
@@ -3752,23 +3734,13 @@
   },
   "HUBC": {
     "capital_start": 100000.0,
-    "cash": 159.67,
-    "equity": 179577.91,
-    "in_position": true,
-    "position": {
-      "buy_date": "2026-11-06",
-      "buy_price": 201.61,
-      "cost": 174191.04,
-      "last_price": 207.66,
-      "market_value": 179418.24,
-      "symbol": "HUBC",
-      "units": 864,
-      "unrealized_pct": 3.0,
-      "unrealized_pnl": 5227.2
-    },
-    "realized_pnl": 74350.71,
+    "cash": 179655.67,
+    "equity": 179655.67,
+    "in_position": false,
+    "position": null,
+    "realized_pnl": 79655.67,
     "symbol": "HUBC",
-    "total_return_pct": 79.58,
+    "total_return_pct": 79.66,
     "trades": [
       {
         "action": "BUY",
@@ -4010,9 +3982,20 @@
         "date": "2026-11-06",
         "price": 201.61,
         "units": 864
+      },
+      {
+        "action": "SELL",
+        "buy_date": "2026-11-06",
+        "buy_price": 201.61,
+        "date": "2026-12-23",
+        "pnl": 5304.96,
+        "pnl_pct": 3.05,
+        "price": 207.75,
+        "proceeds": 179496.0,
+        "units": 864
       }
     ],
-    "trades_count": 27
+    "trades_count": 28
   },
   "LUCK": {
     "capital_start": 100000.0,
@@ -4227,67 +4210,85 @@
   },
   "MARI": {
     "capital_start": 100000.0,
-    "cash": 16240.2,
-    "equity": 16240.2,
+    "cash": 16493.89,
+    "equity": 16493.89,
     "in_position": false,
     "position": null,
-    "realized_pnl": -83759.8,
+    "realized_pnl": -83506.11,
     "symbol": "MARI",
-    "total_return_pct": -83.76,
+    "total_return_pct": -83.51,
     "trades": [
       {
         "action": "BUY",
-        "cost": 98639.1,
+        "cost": 99752.84,
+        "date": "2024-02-15",
+        "price": 2267.11,
+        "units": 44
+      },
+      {
+        "action": "SELL",
+        "buy_date": "2024-02-15",
+        "buy_price": 2267.11,
+        "date": "2024-02-20",
+        "pnl": -4829.44,
+        "pnl_pct": -4.84,
+        "price": 2157.35,
+        "proceeds": 94923.4,
+        "units": 44
+      },
+      {
+        "action": "BUY",
+        "cost": 93942.0,
         "date": "2024-02-29",
         "price": 2348.55,
-        "units": 42
+        "units": 40
       },
       {
         "action": "SELL",
         "buy_date": "2024-02-29",
         "buy_price": 2348.55,
         "date": "2024-06-06",
-        "pnl": 12333.3,
+        "pnl": 11746.0,
         "pnl_pct": 12.5,
         "price": 2642.2,
-        "proceeds": 110972.4,
-        "units": 42
+        "proceeds": 105688.0,
+        "units": 40
       },
       {
         "action": "BUY",
-        "cost": 110352.32,
+        "cost": 104969.28,
         "date": "2024-07-05",
         "price": 2691.52,
-        "units": 41
+        "units": 39
       },
       {
         "action": "SELL",
         "buy_date": "2024-07-05",
         "buy_price": 2691.52,
         "date": "2024-07-12",
-        "pnl": -943.82,
+        "pnl": -897.78,
         "pnl_pct": -0.86,
         "price": 2668.5,
-        "proceeds": 109408.5,
-        "units": 41
+        "proceeds": 104071.5,
+        "units": 39
       },
       {
         "action": "BUY",
-        "cost": 111071.2,
+        "cost": 104537.6,
         "date": "2024-08-12",
         "price": 3266.8,
-        "units": 34
+        "units": 32
       },
       {
         "action": "SELL",
         "buy_date": "2024-08-12",
         "buy_price": 3266.8,
         "date": "2024-09-19",
-        "pnl": -95815.06,
+        "pnl": -90178.88,
         "pnl_pct": -86.26,
         "price": 448.71,
-        "proceeds": 15256.14,
-        "units": 34
+        "proceeds": 14358.72,
+        "units": 32
       },
       {
         "action": "BUY",
@@ -4309,21 +4310,21 @@
       },
       {
         "action": "BUY",
-        "cost": 15771.25,
+        "cost": 16402.1,
         "date": "2025-03-18",
         "price": 630.85,
-        "units": 25
+        "units": 26
       },
       {
         "action": "SELL",
         "buy_date": "2025-03-18",
         "buy_price": 630.85,
         "date": "2025-04-25",
-        "pnl": -362.5,
+        "pnl": -377.0,
         "pnl_pct": -2.3,
         "price": 616.35,
-        "proceeds": 15408.75,
-        "units": 25
+        "proceeds": 16025.1,
+        "units": 26
       },
       {
         "action": "BUY",
@@ -4345,21 +4346,21 @@
       },
       {
         "action": "BUY",
-        "cost": 15148.56,
+        "cost": 15779.75,
         "date": "2025-06-13",
         "price": 631.19,
-        "units": 24
+        "units": 25
       },
       {
         "action": "SELL",
         "buy_date": "2025-06-13",
         "buy_price": 631.19,
         "date": "2025-06-24",
-        "pnl": -7.68,
+        "pnl": -8.0,
         "pnl_pct": -0.05,
         "price": 630.87,
-        "proceeds": 15140.88,
-        "units": 24
+        "proceeds": 15771.75,
+        "units": 25
       },
       {
         "action": "BUY",
@@ -4435,57 +4436,57 @@
       },
       {
         "action": "BUY",
-        "cost": 15033.69,
+        "cost": 15749.58,
         "date": "2025-12-31",
         "price": 715.89,
-        "units": 21
+        "units": 22
       },
       {
         "action": "SELL",
         "buy_date": "2025-12-31",
         "buy_price": 715.89,
         "date": "2026-01-30",
-        "pnl": -122.22,
+        "pnl": -128.04,
         "pnl_pct": -0.81,
         "price": 710.07,
-        "proceeds": 14911.47,
-        "units": 21
+        "proceeds": 15621.54,
+        "units": 22
       },
       {
         "action": "BUY",
-        "cost": 14953.92,
+        "cost": 15577.0,
         "date": "2026-04-03",
         "price": 623.08,
-        "units": 24
+        "units": 25
       },
       {
         "action": "SELL",
         "buy_date": "2026-04-03",
         "buy_price": 623.08,
         "date": "2026-05-05",
-        "pnl": 334.8,
+        "pnl": 348.75,
         "pnl_pct": 2.24,
         "price": 637.03,
-        "proceeds": 15288.72,
-        "units": 24
+        "proceeds": 15925.75,
+        "units": 25
       },
       {
         "action": "BUY",
-        "cost": 15136.53,
+        "cost": 15794.64,
         "date": "2026-06-01",
         "price": 658.11,
-        "units": 23
+        "units": 24
       },
       {
         "action": "SELL",
         "buy_date": "2026-06-01",
         "buy_price": 658.11,
         "date": "2026-07-17",
-        "pnl": -117.3,
+        "pnl": -122.4,
         "pnl_pct": -0.77,
         "price": 653.01,
-        "proceeds": 15019.23,
-        "units": 23
+        "proceeds": 15672.24,
+        "units": 24
       },
       {
         "action": "BUY",
@@ -4524,7 +4525,7 @@
         "units": 23
       }
     ],
-    "trades_count": 32
+    "trades_count": 34
   },
   "MEBL": {
     "capital_start": 100000.0,
@@ -8239,22 +8240,22 @@
   "SYS": {
     "capital_start": 100000.0,
     "cash": 38.47,
-    "equity": 24171.67,
+    "equity": 24024.67,
     "in_position": true,
     "position": {
       "buy_date": "2026-12-04",
       "buy_price": 116.63,
       "cost": 24492.3,
-      "last_price": 114.92,
-      "market_value": 24133.2,
+      "last_price": 114.22,
+      "market_value": 23986.2,
       "symbol": "SYS",
       "units": 210,
-      "unrealized_pct": -1.47,
-      "unrealized_pnl": -359.1
+      "unrealized_pct": -2.07,
+      "unrealized_pnl": -506.1
     },
     "realized_pnl": -75469.23,
     "symbol": "SYS",
-    "total_return_pct": -75.83,
+    "total_return_pct": -75.98,
     "trades": [
       {
         "action": "BUY",
