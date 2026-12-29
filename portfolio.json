@@ -1448,22 +1448,22 @@
   "EFERT": {
     "capital_start": 100000.0,
     "cash": 146.04,
-    "equity": 162790.04,
+    "equity": 162841.14,
     "in_position": true,
     "position": {
       "buy_date": "2026-09-07",
       "buy_price": 189.52,
       "cost": 138349.6,
-      "last_price": 222.8,
-      "market_value": 162644.0,
+      "last_price": 222.87,
+      "market_value": 162695.1,
       "symbol": "EFERT",
       "units": 730,
-      "unrealized_pct": 17.56,
-      "unrealized_pnl": 24294.4
+      "unrealized_pct": 17.6,
+      "unrealized_pnl": 24345.5
     },
     "realized_pnl": 38495.64,
     "symbol": "EFERT",
-    "total_return_pct": 62.79,
+    "total_return_pct": 62.84,
     "trades": [
       {
         "action": "BUY",
@@ -1676,22 +1676,22 @@
   "ENGROH": {
     "capital_start": 100000.0,
     "cash": 102.17,
-    "equity": 258257.86,
+    "equity": 262769.64,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-06",
       "buy_price": 272.41,
       "cost": 237269.11,
-      "last_price": 296.39,
-      "market_value": 258155.69,
+      "last_price": 301.57,
+      "market_value": 262667.47,
       "symbol": "ENGROH",
       "units": 871,
-      "unrealized_pct": 8.8,
-      "unrealized_pnl": 20886.58
+      "unrealized_pct": 10.7,
+      "unrealized_pnl": 25398.36
     },
     "realized_pnl": 137371.28,
     "symbol": "ENGROH",
-    "total_return_pct": 158.26,
+    "total_return_pct": 162.77,
     "trades": [
       {
         "action": "BUY",
@@ -2416,22 +2416,22 @@
   "FFC": {
     "capital_start": 100000.0,
     "cash": 535.74,
-    "equity": 396758.97,
+    "equity": 396442.03,
     "in_position": true,
     "position": {
       "buy_date": "2026-10-30",
       "buy_price": 559.49,
       "cost": 385488.61,
-      "last_price": 575.07,
-      "market_value": 396223.23,
+      "last_price": 574.61,
+      "market_value": 395906.29,
       "symbol": "FFC",
       "units": 689,
-      "unrealized_pct": 2.78,
-      "unrealized_pnl": 10734.62
+      "unrealized_pct": 2.7,
+      "unrealized_pnl": 10417.68
     },
     "realized_pnl": 286024.35,
     "symbol": "FFC",
-    "total_return_pct": 296.76,
+    "total_return_pct": 296.44,
     "trades": [
       {
         "action": "BUY",
@@ -8185,23 +8185,13 @@
   },
   "SYS": {
     "capital_start": 100000.0,
-    "cash": 38.47,
-    "equity": 23904.97,
-    "in_position": true,
-    "position": {
-      "buy_date": "2026-12-04",
-      "buy_price": 116.63,
-      "cost": 24492.3,
-      "last_price": 113.65,
-      "market_value": 23866.5,
-      "symbol": "SYS",
-      "units": 210,
-      "unrealized_pct": -2.56,
-      "unrealized_pnl": -625.8
-    },
-    "realized_pnl": -75469.23,
+    "cash": 23468.17,
+    "equity": 23468.17,
+    "in_position": false,
+    "position": null,
+    "realized_pnl": -76531.83,
     "symbol": "SYS",
-    "total_return_pct": -76.1,
+    "total_return_pct": -76.53,
     "trades": [
       {
         "action": "BUY",
@@ -8461,9 +8451,20 @@
         "date": "2026-12-04",
         "price": 116.63,
         "units": 210
+      },
+      {
+        "action": "SELL",
+        "buy_date": "2026-12-04",
+        "buy_price": 116.63,
+        "date": "2026-12-29",
+        "pnl": -1062.6,
+        "pnl_pct": -4.34,
+        "price": 111.57,
+        "proceeds": 23429.7,
+        "units": 210
       }
     ],
-    "trades_count": 29
+    "trades_count": 30
   },
   "TREET": {
     "capital_start": 100000.0,
