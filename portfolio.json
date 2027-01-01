@@ -1044,22 +1044,22 @@
   "DCR": {
     "capital_start": 100000.0,
     "cash": 20.05,
-    "equity": 248773.97,
+    "equity": 247645.55,
     "in_position": true,
     "position": {
       "buy_date": "2026-12-30",
       "buy_price": 39.28,
       "cost": 246246.32,
-      "last_price": 39.68,
-      "market_value": 248753.92,
+      "last_price": 39.5,
+      "market_value": 247625.5,
       "symbol": "DCR",
       "units": 6269,
-      "unrealized_pct": 1.02,
-      "unrealized_pnl": 2507.6
+      "unrealized_pct": 0.56,
+      "unrealized_pnl": 1379.18
     },
     "realized_pnl": 146266.37,
     "symbol": "DCR",
-    "total_return_pct": 148.77,
+    "total_return_pct": 147.65,
     "trades": [
       {
         "action": "BUY",
@@ -1483,22 +1483,22 @@
   "EFERT": {
     "capital_start": 100000.0,
     "cash": 146.04,
-    "equity": 163454.34,
+    "equity": 163841.24,
     "in_position": true,
     "position": {
       "buy_date": "2026-09-07",
       "buy_price": 189.52,
       "cost": 138349.6,
-      "last_price": 223.71,
-      "market_value": 163308.3,
+      "last_price": 224.24,
+      "market_value": 163695.2,
       "symbol": "EFERT",
       "units": 730,
-      "unrealized_pct": 18.04,
-      "unrealized_pnl": 24958.7
+      "unrealized_pct": 18.32,
+      "unrealized_pnl": 25345.6
     },
     "realized_pnl": 38495.64,
     "symbol": "EFERT",
-    "total_return_pct": 63.45,
+    "total_return_pct": 63.84,
     "trades": [
       {
         "action": "BUY",
@@ -1711,22 +1711,22 @@
   "ENGROH": {
     "capital_start": 100000.0,
     "cash": 185.21,
-    "equity": 257841.53,
+    "equity": 266720.09,
     "in_position": true,
     "position": {
       "buy_date": "2026-11-06",
       "buy_price": 272.41,
       "cost": 231003.68,
-      "last_price": 303.84,
-      "market_value": 257656.32,
+      "last_price": 314.31,
+      "market_value": 266534.88,
       "symbol": "ENGROH",
       "units": 848,
-      "unrealized_pct": 11.54,
-      "unrealized_pnl": 26652.64
+      "unrealized_pct": 15.38,
+      "unrealized_pnl": 35531.2
     },
     "realized_pnl": 131188.89,
     "symbol": "ENGROH",
-    "total_return_pct": 157.84,
+    "total_return_pct": 166.72,
     "trades": [
       {
         "action": "BUY",
@@ -2433,22 +2433,22 @@
   "FFC": {
     "capital_start": 100000.0,
     "cash": 535.74,
-    "equity": 397199.93,
+    "equity": 401085.89,
     "in_position": true,
     "position": {
       "buy_date": "2026-10-30",
       "buy_price": 559.49,
       "cost": 385488.61,
-      "last_price": 575.71,
-      "market_value": 396664.19,
+      "last_price": 581.35,
+      "market_value": 400550.15,
       "symbol": "FFC",
       "units": 689,
-      "unrealized_pct": 2.9,
-      "unrealized_pnl": 11175.58
+      "unrealized_pct": 3.91,
+      "unrealized_pnl": 15061.54
     },
     "realized_pnl": 286024.35,
     "symbol": "FFC",
-    "total_return_pct": 297.2,
+    "total_return_pct": 301.09,
     "trades": [
       {
         "action": "BUY",
